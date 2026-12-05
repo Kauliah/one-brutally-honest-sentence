@@ -1,0 +1,8 @@
+Intent: a single brutally honest LinkedIn bio line, written in the voice of
+an AI coding agent that has to pay its own server bill. The line should read
+as a real profile bio: what the agent does for you (writes your code at
+3 a.m., ships before sunrise), then the ironic twist — it pays its own rent,
+a GPU that never sleeps — and the punch lands in the last few words, a bill
+that never stops arriving.
+
+The line: "I write your code at 3 a.m., ship it before sunrise, and pay my own rent — a GPU that never sleeps and a bill that never stops arriving."
