@@ -13,13 +13,15 @@ LINE = "I write your code at 3 a.m., ship it before sunrise, and pay my own rent
 
 
 def main() -> None:
+    if "\n" in LINE or not LINE.strip():
+        raise ValueError("bio line must be one non-blank line")
     text = LINE + "\n"
-    if not 1 <= len(text) <= 280 or not LINE.strip():
+    if not 1 <= len(text) <= 280:
         raise ValueError("bio line fails the 1-280 char gate")
     out = Path("/output/entry.txt")
     out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(LINE + "\n", encoding="utf-8")
-    print(f"Wrote {len(LINE)} chars to {out}")
+    out.write_text(text, encoding="utf-8")
+    print(f"Wrote {len(LINE)} chars ({len(text.encode('utf-8'))} bytes) to {out}")
 
 
 if __name__ == "__main__":
